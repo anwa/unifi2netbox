@@ -4,6 +4,21 @@ All application changes are documented here. Versions use `vx.y.z`: patch for
 ordinary code commits, minor for an approved functional milestone merge, major
 only on explicit user instruction. Documentation-only changes have no release tag.
 
+## v1.5.2
+
+### Added
+
+- Manual: German version with the same pages and pictures (`manual/de`). The
+	manual now opens in German; a button in the manual window shows the same
+	page in English or German, and the choice is saved as
+	`[ui] manual_language`. Chapter tree and search cover the language shown.
+- `README.de.md`, the German version of the README.
+
+### Changed
+
+- Manual: names the two cases in which the app deletes in NetBox (a template
+	in the device type sync, a restore) and the permission they need.
+
 ## v1.5.1
 
 ### Added

@@ -30,7 +30,9 @@ that part of the review; it shows a note.
 | IP ranges, reserved IPs | IPAM IP range and IP address: add, change |
 | Drive and SFP items | DCIM inventory item: add, change |
 
-The app never needs `delete` permissions.
+The app needs `delete` permissions only for **Delete in NetBox** in the
+[device type sync](../04-device-types/06-netbox-sync.md) and for a
+[restore](../07-backup-restore/02-restore.md) that deletes objects.
 
 ## UniFi keys
 

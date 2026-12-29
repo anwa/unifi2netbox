@@ -40,7 +40,10 @@ changes you select to NetBox. UniFi is only ever read.
 
 - **UniFi is never written.** All UniFi requests are read-only.
 - **Nothing is deleted.** Devices that exist only in NetBox are shown for
-  your review; you delete them yourself if needed.
+  your review; you delete them yourself if needed. There are two exceptions,
+  both of which you choose and confirm: **Delete in NetBox** for a component
+  template when [syncing a device type](04-device-types/06-netbox-sync.md),
+  and a [restore](07-backup-restore/02-restore.md).
 - **Only checked changes are written,** after one confirmation.
 - **Before writing**, UniFi and NetBox are read again; anything that changed
   since the preview is skipped instead of overwritten.
@@ -68,7 +71,9 @@ changes you select to NetBox. UniFi is only ever read.
 
 Open this manual at any time with **Manual** in the header or **F1**. The
 tree on the left lists all chapters and pages; links between pages, **Back**,
-**Forward** and **Overview** work like in a browser.
+**Forward** and **Overview** work like in a browser. The manual opens in
+German; the button **English** next to them shows the same page in English,
+and **Deutsch** leads back. The choice is saved for the next time.
 
 To search, type into the field at the top right (**Ctrl+F**). The pages that
 contain all your words replace the tree, best matches first, each with its

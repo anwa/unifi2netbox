@@ -8,6 +8,9 @@ The search field (Ctrl+F) searches all pages; the results replace the tree
 while a query is entered. Opening a result marks every occurrence of the
 words on the page and jumps to the first; F3 and Shift+F3 move between them,
 Escape ends the search.
+
+The language button shows the same page in the other language; tree and
+search only cover the language shown.
 """
 
 from __future__ import annotations
@@ -16,7 +19,7 @@ import re
 from html import escape
 from pathlib import Path
 
-from PySide6.QtCore import Qt, QTimer, QUrl
+from PySide6.QtCore import Qt, QTimer, QUrl, Signal
 from PySide6.QtGui import (
     QColor,
     QImage,
@@ -46,8 +49,12 @@ from PySide6.QtWidgets import (
 
 from unifi2netbox import theme
 from unifi2netbox.manual import (
+    DEFAULT_LANGUAGE,
+    LANGUAGES,
     ManualEntry,
+    available_languages,
     build_toc,
+    language_root,
     manual_root,
     search_manual,
     search_terms,
@@ -115,16 +122,26 @@ class ManualBrowser(QTextBrowser):
 class ManualWindow(QDialog):
     """Non-modal manual window; reuse one instance and call ``show_page``."""
 
-    def __init__(self, parent: QWidget | None = None, root: Path | None = None):
+    languageChanged = Signal(str)  # noqa: N815 - Qt naming
+
+    def __init__(
+        self,
+        parent: QWidget | None = None,
+        root: Path | None = None,
+        language: str = DEFAULT_LANGUAGE,
+    ):
         super().__init__(parent)
         self.setObjectName("manualWindow")
         self.setWindowTitle("unifi2netbox manual")
         self.setWindowFlag(Qt.WindowType.Window, True)
         self.setWindowFlag(Qt.WindowType.WindowContextHelpButtonHint, False)
         self.resize(1100, 760)
-        self.root = root if root is not None else manual_root()
-        if self.root is not None and not (self.root / "index.md").is_file():
-            self.root = None
+        self.base = root if root is not None else manual_root()
+        if self.base is not None and not (self.base / "index.md").is_file():
+            self.base = None
+        self.languages = available_languages(self.base) if self.base else ()
+        self.language = language if language in self.languages else "en"
+        self.root = language_root(self.base, self.language) if self.base else None
         self.items: dict[Path, QTreeWidgetItem] = {}
 
         layout = QVBoxLayout(self)
@@ -143,6 +160,12 @@ class ManualWindow(QDialog):
         for button in (self.back_button, self.forward_button, self.home_button):
             button.setProperty("variant", "ghost")
             bar.addWidget(button)
+        self.language_button = QPushButton()
+        self.language_button.setObjectName("manualLanguage")
+        self.language_button.setProperty("variant", "ghost")
+        self.language_button.setVisible(len(self.languages) > 1)
+        bar.addWidget(self.language_button)
+        self._update_language_button()
         bar.addStretch()
         self.search = QLineEdit()
         self.search.setObjectName("manualSearch")
@@ -184,6 +207,9 @@ class ManualWindow(QDialog):
         self.back_button.clicked.connect(self.browser.backward)
         self.forward_button.clicked.connect(self.browser.forward)
         self.home_button.clicked.connect(lambda: self.show_page())
+        self.language_button.clicked.connect(
+            lambda: self.set_language(self._other_language())
+        )
         self.browser.backwardAvailable.connect(self.back_button.setEnabled)
         self.browser.forwardAvailable.connect(self.forward_button.setEnabled)
         self.browser.sourceChanged.connect(self._sync_tree)
@@ -217,6 +243,39 @@ class ManualWindow(QDialog):
         self._add(build_toc(self.root), None)
         self.tree.expandAll()
         self.show_page()
+
+    # -- language ----------------------------------------------------------------
+
+    def _other_language(self) -> str:
+        return next((x for x in self.languages if x != self.language), self.language)
+
+    def _update_language_button(self) -> None:
+        other = LANGUAGES[self._other_language()]
+        self.language_button.setText(other)
+        self.language_button.setToolTip(f"Show this page in {other}")
+
+    def set_language(self, language: str) -> None:
+        """Show the current page in another language of the manual."""
+        if language == self.language or language not in self.languages:
+            return
+        page = self.current_page()
+        relative = ""
+        if page is not None and page.is_relative_to(self.root.resolve()):
+            relative = page.relative_to(self.root.resolve()).as_posix()
+        self.language = language
+        self.root = language_root(self.base, language)
+        self.tree.blockSignals(True)
+        self.tree.clear()
+        self.items.clear()
+        self._add(build_toc(self.root), None)
+        self.tree.expandAll()
+        self.tree.blockSignals(False)
+        self.show_page(relative if (self.root / relative).is_file() else "")
+        # The history holds pages of the other language, which the tree lacks.
+        self.browser.clearHistory()
+        self._update_language_button()
+        self.run_search()
+        self.languageChanged.emit(language)
 
     # -- search ------------------------------------------------------------------
 

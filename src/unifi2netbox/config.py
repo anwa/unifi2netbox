@@ -198,6 +198,7 @@ def local_type_folder(config: DeviceTypesConfig, config_path: Path) -> Path:
 
 
 THEME_CHOICES = ("system", "light", "dark")
+MANUAL_LANGUAGES = ("de", "en")
 
 
 _LAYOUT_STATE = re.compile(r"[A-Za-z0-9+/=,]*")
@@ -206,6 +207,7 @@ _LAYOUT_STATE = re.compile(r"[A-Za-z0-9+/=,]*")
 @dataclass(frozen=True)
 class UiConfig:
     theme: str = "system"
+    manual_language: str = "de"
     # Device type editor window: geometry and splitter states (Qt, base64).
     type_editor_geometry: str = ""
     type_editor_splitters: str = ""
@@ -215,6 +217,8 @@ class UiConfig:
     def __post_init__(self) -> None:
         if self.theme not in THEME_CHOICES:
             raise ConfigError("Theme must be system, light or dark.")
+        if self.manual_language not in MANUAL_LANGUAGES:
+            raise ConfigError("Manual language must be de or en.")
         if not isinstance(self.type_editor_collapsed, str) or not re.fullmatch(
             r"[a-z,]{0,200}", self.type_editor_collapsed
         ):

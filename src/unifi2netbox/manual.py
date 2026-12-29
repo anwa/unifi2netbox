@@ -5,6 +5,10 @@ to the executable's ``_internal`` data in packaged builds). Each folder has an
 ``index.md``; the first ``# `` heading of a file is its title. Entries sort by
 file or folder name, so numeric prefixes (``01-...``) set the order. The root
 ``index.md`` is the overview shown first.
+
+The English pages lie directly in the manual folder. A translation lies in a
+subfolder named by its language code (``manual/de``) with the same files; all
+languages share the pictures in ``manual/images``.
 """
 
 from __future__ import annotations
@@ -15,6 +19,10 @@ from dataclasses import dataclass
 from pathlib import Path
 
 INDEX = "index.md"
+LANGUAGES = {"de": "Deutsch", "en": "English"}
+DEFAULT_LANGUAGE = "de"
+_BASE_LANGUAGE = "en"  # the pages directly in the manual folder
+_TRANSLATIONS = frozenset(LANGUAGES) - {_BASE_LANGUAGE}
 
 
 @dataclass(frozen=True)
@@ -35,6 +43,28 @@ def manual_root() -> Path | None:
         if (candidate / INDEX).is_file():
             return candidate
     return None
+
+
+def available_languages(root: Path) -> tuple[str, ...]:
+    """The languages that the manual folder ``root`` holds."""
+    return tuple(
+        language
+        for language in LANGUAGES
+        if (_language_folder(root, language) / INDEX).is_file()
+    )
+
+
+def language_root(root: Path, language: str) -> Path:
+    """The folder with the pages of ``language``; English if it is missing."""
+    return (
+        _language_folder(root, language)
+        if language in available_languages(root)
+        else root
+    )
+
+
+def _language_folder(root: Path, language: str) -> Path:
+    return root if language == _BASE_LANGUAGE else root / language
 
 
 def title_of(path: Path) -> str:
@@ -58,6 +88,8 @@ def build_toc(root: Path) -> ManualEntry:
 def _children(folder: Path) -> tuple[ManualEntry, ...]:
     entries = []
     for item in sorted(folder.iterdir(), key=lambda p: p.name.lower()):
+        if item.name in _TRANSLATIONS:
+            continue
         if item.is_dir() and (item / INDEX).is_file():
             entries.append(
                 ManualEntry(title_of(item / INDEX), item / INDEX, _children(item))
@@ -135,6 +167,8 @@ def _pages(root: Path):
     """(path, title, chapter, headings, text) of every page, cached per file."""
     result = []
     for path in sorted(root.rglob("*.md")):
+        if path.relative_to(root).parts[0] in _TRANSLATIONS:
+            continue
         try:
             stamp = path.stat().st_mtime_ns
         except OSError:

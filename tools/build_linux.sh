@@ -33,7 +33,7 @@ if [[ -n "${forbidden}" ]]; then
     echo "Forbidden files in bundle: ${forbidden}" >&2
     exit 1
 fi
-for notice in LICENSE THIRD_PARTY_NOTICES.md manual/index.md; do
+for notice in LICENSE THIRD_PARTY_NOTICES.md manual/index.md manual/de/index.md; do
     test -f "dist/unifi2netbox/_internal/${notice}" || { echo "Missing ${notice}" >&2; exit 1; }
 done
 

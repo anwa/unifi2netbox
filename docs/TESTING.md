@@ -851,6 +851,15 @@ preview showed all three in sync, the other 157 objects still pending, and a
 second apply had nothing to write. The run is in the write history; the
 objects stay in NetBox as approved.
 
+On 2026-12-29 the assistant checked the German manual (application 1.5.2
+working tree on `feature/german-manual`), offline: both languages have the
+same pages, headings, tables, lists, links and pictures, the German pages
+keep the bold labels of the application, all links and heading anchors
+resolve, and the manual window opens in German, switches the page shown,
+searches one language only and saves the choice. The manual window was
+rendered offscreen with demo data and reviewed visually. Not checked: a
+packaged build and a real desktop.
+
 On 2026-11-20 the assistant checked the manual search (application 1.5.1
 working tree on `feature/manual-search`), offline: ranking and the
 all-words rule on a small manual, Markdown stripped for excerpts
