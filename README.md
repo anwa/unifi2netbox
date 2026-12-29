@@ -1,11 +1,11 @@
 # unifi2netbox
 
-Latest main release: **v1.5.0** (M15 NetBox backup and restore: one-file
-backups, restore into any NetBox in dependency order with dry-run check). Download the Windows installer or the
-Ubuntu `.deb` from the
-[GitHub releases](https://github.com/anwa/unifi2netbox/releases).
+[Deutsche Version](README.de.md)
 
-Release **v1.5.0** compares UniFi Network inventory with NetBox in a modern
+Download the Windows installer or the Ubuntu `.deb` from the
+[latest release](https://github.com/anwa/unifi2netbox/releases/latest).
+
+unifi2netbox compares UniFi Network inventory with NetBox in a modern
 review window (light and dark mode), explains matches, conflicts and Device
 Type suggestions, and applies selected, confirmed changes to NetBox with
 re-reads before writing, read-back verification afterwards and a saved write
@@ -19,9 +19,8 @@ See [API capabilities](docs/API_CAPABILITIES.md) for the reference schemas and
 version-specific verification limits.
 
 Python desktop application for reviewing UniFi inventory differences before
-applying selected changes to NetBox. The capabilities below are part of
-release v1.5.0; see [CHANGELOG.md](CHANGELOG.md) for the version-by-version
-history.
+applying selected changes to NetBox. See [CHANGELOG.md](CHANGELOG.md) for the
+version-by-version history.
 
 ## Current Capabilities
 
@@ -238,7 +237,8 @@ header), and the app has its own icon in title bars, taskbar and executable.
 
 Initially support one controller/site. Equipment inventory includes cameras,
 NVRs, Access hardware and UNAS where their separate APIs allow it. Recordings,
-file content and personal access records are excluded. All UI/code/docs are English.
+file content and personal access records are excluded. The user interface,
+code and documentation are English; this README is also available in German.
 
 ## Compatibility
 
