@@ -45,7 +45,7 @@ if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed." }
 $forbidden = Get-ChildItem -Recurse dist\unifi2netbox -File |
     Where-Object { $_.Name -match '^(config\.toml|snapshots\.sqlite3|write-journal\.sqlite3)$' -or $_.Extension -in '.har', '.pcap' }
 if ($forbidden) { throw "Forbidden files in bundle: $($forbidden.FullName -join ', ')" }
-foreach ($notice in 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'manual/index.md') {
+foreach ($notice in 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'manual/index.md', 'manual/de/index.md') {
     if (-not (Test-Path "dist\unifi2netbox\_internal\$notice")) { throw "Missing $notice in bundle." }
 }
 

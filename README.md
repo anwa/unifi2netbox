@@ -1,11 +1,11 @@
 # unifi2netbox
 
-Latest main release: **v1.5.0** (M15 NetBox backup and restore: one-file
-backups, restore into any NetBox in dependency order with dry-run check). Download the Windows installer or the
-Ubuntu `.deb` from the
-[GitHub releases](https://github.com/anwa/unifi2netbox/releases).
+[Deutsche Version](README.de.md)
 
-Release **v1.5.0** compares UniFi Network inventory with NetBox in a modern
+Download the Windows installer or the Ubuntu `.deb` from the
+[latest release](https://github.com/anwa/unifi2netbox/releases/latest).
+
+unifi2netbox compares UniFi Network inventory with NetBox in a modern
 review window (light and dark mode), explains matches, conflicts and Device
 Type suggestions, and applies selected, confirmed changes to NetBox with
 re-reads before writing, read-back verification afterwards and a saved write
@@ -19,9 +19,8 @@ See [API capabilities](docs/API_CAPABILITIES.md) for the reference schemas and
 version-specific verification limits.
 
 Python desktop application for reviewing UniFi inventory differences before
-applying selected changes to NetBox. The capabilities below are part of
-release v1.5.0; see [CHANGELOG.md](CHANGELOG.md) for the version-by-version
-history.
+applying selected changes to NetBox. See [CHANGELOG.md](CHANGELOG.md) for the
+version-by-version history.
 
 ## Current Capabilities
 
@@ -173,8 +172,11 @@ header), and the app has its own icon in title bars, taskbar and executable.
 - **Manual** opens the user manual from [`manual/`](manual/index.md): the
   chapter tree on the left, the page with screenshots on the right, starting
   at the overview, and a full-text search (Ctrl+F) with results, marked
-  words and F3 to move between them. The same Markdown pages can be read on
-  GitHub.
+  words and F3 to move between them. The manual opens in
+  [German](manual/de/index.md); a button switches the page shown to
+  [English](manual/index.md) and back, and the choice is saved as
+  `[ui] manual_language` (`de` or `en`). The same Markdown pages can be read
+  on GitHub.
 - Summary cards count new devices, devices with changes, devices in sync,
   devices that need attention and NetBox-only devices; clicking a card filters
   the table. Filter chips and a name/model search narrow the list further.
@@ -238,7 +240,9 @@ header), and the app has its own icon in title bars, taskbar and executable.
 
 Initially support one controller/site. Equipment inventory includes cameras,
 NVRs, Access hardware and UNAS where their separate APIs allow it. Recordings,
-file content and personal access records are excluded. All UI/code/docs are English.
+file content and personal access records are excluded. The user interface,
+code and documentation are English; this README and the user manual are also
+available in German.
 
 ## Compatibility
 

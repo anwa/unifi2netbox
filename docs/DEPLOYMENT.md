@@ -187,7 +187,8 @@ python -m PyInstaller --noconfirm --clean --windowed --onedir --name unifi2netbo
 Since 0.10.1 the recipe embeds the application icon (`--icon`) and bundles
 the icon resources the windows use (`--add-data .../resources`). Since 1.1.1
 it also bundles the user manual (`--add-data "manual:manual"`); both build
-scripts fail when `manual/index.md` is missing from the bundle.
+scripts fail when `manual/index.md` or `manual/de/index.md` (the German
+manual) is missing from the bundle.
 
 The executable is `dist/unifi2netbox/unifi2netbox.exe`. Distribute the entire
 `dist/unifi2netbox` directory, not just the executable. The standalone directory

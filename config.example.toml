@@ -22,3 +22,4 @@ netbox_site_name = ""
 
 [ui]
 theme = "system"
+manual_language = "de"

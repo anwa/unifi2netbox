@@ -157,3 +157,6 @@ def test_ui_section_roundtrip_defaults_and_validation(tmp_path):
     assert load_ui_config(path).theme == "dark"
     with pytest.raises(ConfigError):
         UiConfig(theme="purple")
+    assert UiConfig().manual_language == "de"
+    with pytest.raises(ConfigError):
+        UiConfig(manual_language="fr")

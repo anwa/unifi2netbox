@@ -41,7 +41,7 @@ Every written object is read back from NetBox:
 
 The app never writes again on its own.
 
-## Things the app never does
+## Things a run never does
 
 - write to UniFi,
 - delete anything in NetBox,

@@ -2566,12 +2566,20 @@ class MainWindow(QMainWindow):
     def show_manual(self, page: str = "") -> None:
         """Open (or raise) the manual window at a page or the overview."""
         if self.manual_window is None:
-            self.manual_window = ManualWindow(self)
+            self.manual_window = ManualWindow(self, language=self.ui.manual_language)
+            self.manual_window.languageChanged.connect(self._save_manual_language)
         if page:
             self.manual_window.show_page(page)
         self.manual_window.show()
         self.manual_window.raise_()
         self.manual_window.activateWindow()
+
+    def _save_manual_language(self, language: str) -> None:
+        try:
+            self.ui = replace(load_ui_config(self.path), manual_language=language)
+            save_ui_config(self.path, self.ui)
+        except ConfigError as error:
+            self.statusBar().showMessage(f"Manual language not saved: {error}")
 
     def _hook_editor(self, editor: DeviceTypeEditor) -> None:
         if not editor.property("typeSavedHooked"):
