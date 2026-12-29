@@ -179,6 +179,17 @@ workflow built `unifi2netbox_1.5.1_amd64.deb` and the Linux tarball. All
 three files and `SHA256SUMS.txt` are attached to the public GitHub release
 v1.5.1 (approved by the user on 2026-11-20).
 
+Release v1.5.2 (tag v1.5.2 on merge commit 88eff16, German manual) was built
+on 2026-12-29 the same way from a clean detached worktree at the tag: bundle
+check and native smoke test passed (1 passed, 1 skipped), the exe reports
+`1.5.2`, the directory is about 133 MB and the installer
+`unifi2netbox-1.5.2-setup.exe` is 46.3 MB (SHA-256
+`7A023AE2FD8A13803C93262765BEE64EB70F7472B29E3EA79A6973EA3089EB33`), also
+copied to the local `dist\installer\`. Verified in the packaged app on
+Windows 11 with an empty temporary configuration: F1 opens the manual in
+German, the language button shows it in English and the choice is saved. Not
+verified: installer upgrade/uninstall. The Windows build is not code-signed.
+
 ```powershell
 python -m pip install -r requirements-build.txt
 python -m PyInstaller --noconfirm --clean --windowed --onedir --name unifi2netbox --icon src/unifi2netbox/resources/unifi2netbox.ico --paths src --recursive-copy-metadata unifi2netbox --add-data "LICENSE:." --add-data "docs/THIRD_PARTY_NOTICES.md:." --add-data "manual:manual" --add-data "src/unifi2netbox/resources:unifi2netbox/resources" src/unifi2netbox/__main__.py

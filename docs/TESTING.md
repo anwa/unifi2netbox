@@ -857,8 +857,9 @@ same pages, headings, tables, lists, links and pictures, the German pages
 keep the bold labels of the application, all links and heading anchors
 resolve, and the manual window opens in German, switches the page shown,
 searches one language only and saves the choice. The manual window was
-rendered offscreen with demo data and reviewed visually. Not checked: a
-packaged build and a real desktop.
+rendered offscreen with demo data and reviewed visually. The packaged
+Windows build of v1.5.2 opens it with F1 in German, and the language button
+switches to English and saves the choice. Not checked: a Linux desktop.
 
 On 2026-11-20 the assistant checked the manual search (application 1.5.1
 working tree on `feature/manual-search`), offline: ranking and the
