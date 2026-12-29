@@ -189,6 +189,11 @@ copied to the local `dist\installer\`. Verified in the packaged app on
 Windows 11 with an empty temporary configuration: F1 opens the manual in
 German, the language button shows it in English and the choice is saved. Not
 verified: installer upgrade/uninstall. The Windows build is not code-signed.
+The Offline Tests and Packages workflows passed for main and the tag; the
+Packages workflow built `unifi2netbox_1.5.2_amd64.deb` and the Linux tarball
+(which contains the German manual). All three files and `SHA256SUMS.txt` are
+attached to the public GitHub release v1.5.2 (approved by the user on
+2026-12-29).
 
 ```powershell
 python -m pip install -r requirements-build.txt
