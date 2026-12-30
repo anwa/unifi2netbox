@@ -1,0 +1,94 @@
+{
+  "slug": "unifi2netbox",
+  "reviewed": "1.5.2",
+  "name": "unifi2netbox",
+  "order": 60,
+  "license": "MIT",
+  "github": "https://github.com/anwa/unifi2netbox",
+  "platforms": "Windows 11, Ubuntu (x64)",
+  "icon": "src/unifi2netbox/resources/icon.svg",
+  "category": {
+    "de": "Netzwerk",
+    "en": "Network"
+  },
+  "status": {
+    "de": "Ausgereift",
+    "en": "Mature"
+  },
+  "tagline": {
+    "de": "Vergleicht das UniFi-Netzwerk mit NetBox und übernimmt nur die Änderungen, die du freigibst.",
+    "en": "Compares your UniFi network with NetBox and applies only the changes you approve."
+  },
+  "changelog_language": "en",
+  "screenshots": [
+    {
+      "path": "screenshots/review.png",
+      "own": true,
+      "title": {
+        "de": "Abgleich im Überblick: Was ist neu, was weicht ab?",
+        "en": "The review at a glance: what is new, what differs?"
+      }
+    },
+    {
+      "path": "screenshots/interfaces.png",
+      "own": true,
+      "title": {
+        "de": "Portkonfiguration auf den NetBox-Interfaces",
+        "en": "Port configuration on the NetBox interfaces"
+      }
+    },
+    {
+      "path": "screenshots/cables.png",
+      "own": true,
+      "title": {
+        "de": "Kabelvorschläge aus Uplink und LLDP",
+        "en": "Cable suggestions from uplink and LLDP"
+      }
+    },
+    {
+      "path": "screenshots/types.png",
+      "own": true,
+      "title": {
+        "de": "Editor für Gerätetypen",
+        "en": "Device type editor"
+      }
+    },
+    {
+      "path": "screenshots/confirm.png",
+      "own": true,
+      "title": {
+        "de": "Eine Bestätigung, bevor etwas geschrieben wird",
+        "en": "One confirmation before anything is written"
+      }
+    },
+    {
+      "path": "screenshots/restore.png",
+      "own": true,
+      "title": {
+        "de": "NetBox aus einer Sicherung wiederherstellen",
+        "en": "Restoring NetBox from a backup"
+      }
+    },
+    {
+      "path": "screenshots/dark.png",
+      "own": true,
+      "title": {
+        "de": "Dunkle Darstellung",
+        "en": "Dark mode"
+      }
+    }
+  ],
+  "manuals": {
+    "de": {
+      "kind": "folder",
+      "path": "manual/de"
+    },
+    "en": {
+      "kind": "folder",
+      "path": "manual",
+      "exclude": [
+        "de"
+      ]
+    }
+  }
+}
