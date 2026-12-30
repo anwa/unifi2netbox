@@ -1,0 +1,183 @@
+{
+  "product": "unifi2netbox",
+  "version": "1.5.2",
+  "maxSeconds": 300,
+  "languages": [
+    {
+      "id": "en",
+      "track": "English",
+      "iso": "eng",
+      "voice": "Gfpl8Yo74Is0W6cPUWWT",
+      "voiceName": "Max - eLearning, Documentary, Friendly"
+    }
+  ],
+  "scenes": [
+    {
+      "title": "Network and documentation",
+      "clip": "review",
+      "card": true,
+      "text": {
+        "en": "Does your documentation still match your network? unifi2netbox compares your UniFi with NetBox and shows you every difference."
+      }
+    },
+    {
+      "title": "Connect",
+      "clip": "settings",
+      "text": {
+        "en": "Under Settings, you enter the addresses and keys of NetBox and UniFi."
+      }
+    },
+    {
+      "title": "Read both inventories",
+      "clip": "connected",
+      "click": "refresh",
+      "text": {
+        "en": "Refresh reads both sides. Nothing is written."
+      }
+    },
+    {
+      "title": "The overview",
+      "clip": "review",
+      "marks": [
+        {
+          "point": "cards",
+          "from": 0.02,
+          "to": 0.42
+        }
+      ],
+      "click": "f-create",
+      "text": {
+        "en": "At the top you see what it found: new devices, changes, and what exists only in NetBox. On the right, the values of both sides are next to each other. Whatever is checked will be applied later."
+      }
+    },
+    {
+      "title": "New devices",
+      "clip": "new",
+      "text": {
+        "en": "New shows new devices. This door intercom still needs a device type."
+      }
+    },
+    {
+      "title": "Choose a device type",
+      "clip": "picker",
+      "text": {
+        "en": "You search in NetBox, in your own folder or in the library of the NetBox community. If NetBox does not have it, the program creates it along the way."
+      }
+    },
+    {
+      "title": "Edit device types",
+      "clip": "editor",
+      "then": {
+        "clip": "sync",
+        "at": 0.62
+      },
+      "text": {
+        "en": "You edit your own device types in the editor. It validates them and marks what differs in NetBox. With Sync, you bring both sides in line, value by value."
+      }
+    },
+    {
+      "title": "Networks",
+      "clip": "networks",
+      "click": "f-interfaces",
+      "text": {
+        "en": "Networks lists the VLANs and their address ranges. Here, one VLAN still has another name in NetBox, and its range is missing."
+      }
+    },
+    {
+      "title": "Switch ports",
+      "clip": "interfaces",
+      "click": "f-cables",
+      "text": {
+        "en": "Interfaces are the ports of your switches. The program transfers their VLANs, the description and the settings for power over Ethernet."
+      }
+    },
+    {
+      "title": "Cables",
+      "clip": "cables",
+      "click": "f-addresses",
+      "text": {
+        "en": "Cables suggests cables, based on what the devices themselves report about their neighbours. Existing cables stay as they are."
+      }
+    },
+    {
+      "title": "Addresses and wireless",
+      "clip": "addresses",
+      "then": {
+        "clip": "wireless",
+        "at": 0.55
+      },
+      "text": {
+        "en": "Addresses contains the addresses of the devices, the DHCP ranges and the reservations. Wireless lists the wireless networks. The program never reads their passphrase."
+      }
+    },
+    {
+      "title": "Cameras, doors and storage",
+      "clip": "storage",
+      "then": {
+        "clip": "modules",
+        "at": 0.7
+      },
+      "text": {
+        "en": "If you like, cameras from Protect, door devices from Access and a network storage with its drives are included. SFP modules are listed under Modules."
+      }
+    },
+    {
+      "title": "Test first, then write",
+      "clip": "ready",
+      "marks": [
+        {
+          "point": "dry-run",
+          "from": 0.02,
+          "to": 0.35
+        }
+      ],
+      "click": "apply",
+      "then": {
+        "clip": "confirm",
+        "at": 0.62
+      },
+      "text": {
+        "en": "Dry run is a rehearsal that changes nothing. Apply writes the changes. Before that, the program sums up once more what it is going to write."
+      }
+    },
+    {
+      "title": "Checked afterwards",
+      "clip": "history",
+      "text": {
+        "en": "Before writing, it reads both sides again and skips anything that has changed in the meantime. Afterwards it verifies every value. The history shows what happened."
+      }
+    },
+    {
+      "title": "Backup and restore",
+      "clip": "backup",
+      "then": {
+        "clip": "restore",
+        "at": 0.4
+      },
+      "text": {
+        "en": "Backup saves the data of your NetBox to a file. Restore brings it back, even into another NetBox. A check first shows what would be created or changed."
+      }
+    },
+    {
+      "title": "Help in the program",
+      "clip": "manual-en",
+      "text": {
+        "en": "Press F one to open the manual, in English or German, with full-text search."
+      }
+    },
+    {
+      "title": "Your data",
+      "card": true,
+      "text": {
+        "en": "The program runs on your computer. Your keys are stored there unencrypted, so protect the folder. It goes online only when you click, for example for the library of device types."
+      }
+    },
+    {
+      "title": "You decide",
+      "card": true,
+      "text": {
+        "en": "The program changes nothing in UniFi, and the comparison deletes nothing in NetBox. You need NetBox four point seven. For all functions, you also need UniFi Network eleven."
+      }
+    }
+  ]
+}

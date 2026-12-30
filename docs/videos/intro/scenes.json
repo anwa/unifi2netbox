@@ -1,0 +1,208 @@
+{
+  "product": "unifi2netbox",
+  "version": "1.5.2",
+  "maxSeconds": 300,
+  "languages": [
+    {
+      "id": "de",
+      "track": "Deutsch",
+      "iso": "deu",
+      "voice": "rKiu7lQ4c5P3az3745s3",
+      "voiceName": "Carla Blum"
+    },
+    {
+      "id": "by",
+      "track": "Bairisch",
+      "iso": "bar",
+      "voice": "1kRkkTk6CySAmbtAq5Qe",
+      "voiceName": "Bettina Bayrisch"
+    }
+  ],
+  "scenes": [
+    {
+      "title": "Netzwerk und Dokumentation",
+      "clip": "review",
+      "card": true,
+      "text": {
+        "de": "Stimmt deine Dokumentation noch mit dem Netzwerk überein? unifi2netbox vergleicht dein UniFi mit NetBox und zeigt dir jeden Unterschied.",
+        "by": "Servus! Stimmt dei Dokumentation no mit'm Netzwerk überein? unifi2netbox vergleicht dei UniFi mit NetBox und zoagt da jeden Unterschied."
+      }
+    },
+    {
+      "title": "Verbinden",
+      "clip": "settings",
+      "text": {
+        "de": "Die Oberfläche ist englisch. Unter Settings, den Einstellungen, trägst du die Adressen und Schlüssel von NetBox und UniFi ein.",
+        "by": "De Oberfläch is englisch. Unter Settings, de Einstellungen, tragst de Adressn und Schlüssel vo NetBox und UniFi ei."
+      }
+    },
+    {
+      "title": "Beide Bestände lesen",
+      "clip": "connected",
+      "click": "refresh",
+      "text": {
+        "de": "Mit Refresh liest das Programm beide Seiten. Geschrieben wird dabei nichts.",
+        "by": "Mit Refresh liest as Programm boade Seitn. Gschriebn werd dabei nix."
+      }
+    },
+    {
+      "title": "Der Überblick",
+      "clip": "review",
+      "marks": [
+        {
+          "point": "cards",
+          "from": 0.02,
+          "to": 0.42
+        }
+      ],
+      "click": "f-create",
+      "text": {
+        "de": "Oben siehst du, was es gefunden hat: neue Geräte, Änderungen, und was nur in NetBox steht. Rechts stehen die Werte beider Seiten nebeneinander. Was ein Häkchen hat, wird später übernommen.",
+        "by": "Obn siehgst, wos's gfundn hod: neie Geräte, Änderungen, und wos bloß in NetBox steht. Rechts stengan de Werte vo boade Seitn nebnanand. Wos a Hakerl hod, werd später übernomma."
+      }
+    },
+    {
+      "title": "Neue Geräte",
+      "clip": "new",
+      "text": {
+        "de": "New zeigt neue Geräte. Dieser Türsprechstelle fehlt noch der Gerätetyp, auf Englisch Device type.",
+        "by": "New zoagt neie Geräte. Dera Türsprechstell fehlt no da Gerätetyp, auf Englisch Device type."
+      }
+    },
+    {
+      "title": "Gerätetyp wählen",
+      "clip": "picker",
+      "text": {
+        "de": "Du suchst ihn in NetBox, in deinem eigenen Ordner oder in der Bibliothek der NetBox-Community. Fehlt er in NetBox, legt das Programm ihn mit an.",
+        "by": "Du suachst'n in NetBox, in deim eignen Ordner oda in da Bibliothek vo da NetBox-Community. Wenn a in NetBox fehlt, legt'n as Programm mit o."
+      }
+    },
+    {
+      "title": "Gerätetypen bearbeiten",
+      "clip": "editor",
+      "then": {
+        "clip": "sync",
+        "at": 0.62
+      },
+      "text": {
+        "de": "Eigene Gerätetypen bearbeitest du im Editor. Er prüft sie und markiert, was in NetBox anders ist. Mit Sync gleichst du beide Seiten ab, Wert für Wert.",
+        "by": "Eigne Gerätetypn bearbeitst im Editor. Der prüft s' und markiert, wos in NetBox anders is. Mit Sync gleichst boade Seitn ab, Wert für Wert."
+      }
+    },
+    {
+      "title": "Netzwerke",
+      "clip": "networks",
+      "click": "f-interfaces",
+      "text": {
+        "de": "Unter Networks findest du die VLANs und ihre Adressbereiche. Hier heißt ein VLAN in NetBox noch anders, und sein Bereich fehlt.",
+        "by": "Unter Networks findst de VLANs und eahnane Adressbereiche. Do hoaßt a VLAN in NetBox no anders, und sei Bereich fehlt."
+      }
+    },
+    {
+      "title": "Switch-Ports",
+      "clip": "interfaces",
+      "click": "f-cables",
+      "text": {
+        "de": "Interfaces sind die Anschlüsse deiner Switches. Das Programm überträgt ihre VLANs, die Beschreibung und die Stromversorgung über das Netzwerkkabel.",
+        "by": "Interfaces san de Anschlüsse vo deine Switches. As Programm übertragt eahnane VLANs, de Beschreibung und de Stromversorgung übers Netzwerkkabel."
+      }
+    },
+    {
+      "title": "Kabel",
+      "clip": "cables",
+      "click": "f-addresses",
+      "text": {
+        "de": "Cables schlägt Kabel vor. Grundlage ist, was die Geräte selbst über ihre Nachbarn melden. Vorhandene Kabel bleiben unverändert.",
+        "by": "Cables schlogt Kabel vor. Grundlag is, wos de Geräte selba über eahnane Nachbarn meldn. Vorhandene Kabel bleim, wia s' san."
+      }
+    },
+    {
+      "title": "Adressen und WLAN",
+      "clip": "addresses",
+      "then": {
+        "clip": "wireless",
+        "at": 0.55
+      },
+      "text": {
+        "de": "Addresses enthält die Adressen der Geräte, die DHCP-Bereiche und die Reservierungen. Unter Wireless stehen die WLANs. Ihr Kennwort liest das Programm nie.",
+        "by": "In Addresses stengan de Adressn vo de Geräte, de DHCP-Bereiche und de Reservierungen. Unter Wireless stengan de WLANs. Des Kennwort liest as Programm nia."
+      }
+    },
+    {
+      "title": "Kameras, Türen und Speicher",
+      "clip": "storage",
+      "then": {
+        "clip": "modules",
+        "at": 0.7
+      },
+      "text": {
+        "de": "Auf Wunsch kommen Kameras aus Protect, Türgeräte aus Access und ein Netzwerkspeicher samt Laufwerken dazu. SFP-Module findest du unter Modules.",
+        "by": "Wennst mogst, kemman Kameras aus Protect, Türgeräte aus Access und a Netzwerkspeicher mitsamt de Laufwerke dazua. SFP-Module findst unter Modules."
+      }
+    },
+    {
+      "title": "Erst testen, dann schreiben",
+      "clip": "ready",
+      "marks": [
+        {
+          "point": "dry-run",
+          "from": 0.02,
+          "to": 0.35
+        }
+      ],
+      "click": "apply",
+      "then": {
+        "clip": "confirm",
+        "at": 0.62
+      },
+      "text": {
+        "de": "Mit Dry run machst du einen Probelauf, der nichts verändert. Apply heißt übernehmen. Vorher fasst das Programm noch einmal zusammen, was es schreiben wird.",
+        "by": "Mit Dry run machst an Probelauf, der nix verändert. Apply hoaßt übernehma. Vorher fasst as Programm no amoi zamm, wos's schreibn werd."
+      }
+    },
+    {
+      "title": "Kontrolle danach",
+      "clip": "history",
+      "text": {
+        "de": "Vor dem Schreiben liest es beide Seiten noch einmal und überspringt, was sich inzwischen geändert hat. Danach kontrolliert es jeden Wert. Der Verlauf zeigt, was passiert ist.",
+        "by": "Vorm Schreibn liest's boade Seitn no amoi und lasst aus, wos se inzwischn gändert hod. Danach kontrolliert's jeden Wert. Da Verlauf zoagt, wos passiert is."
+      }
+    },
+    {
+      "title": "Sichern und wiederherstellen",
+      "clip": "backup",
+      "then": {
+        "clip": "restore",
+        "at": 0.4
+      },
+      "text": {
+        "de": "Mit Backup sicherst du die Daten deiner NetBox in einer Datei. Restore stellt sie wieder her, auch in einer anderen NetBox. Vorher zeigt eine Prüfung, was angelegt oder geändert würde.",
+        "by": "Mit Backup sicherst de Daten vo deiner NetBox in oana Datei. Restore stellt s' wieder her, aa in oana andern NetBox. Vorher zoagt a Prüfung, wos oglegt oda gändert werad."
+      }
+    },
+    {
+      "title": "Hilfe im Programm",
+      "clip": "manual-de",
+      "text": {
+        "de": "Mit der Taste F eins öffnest du das Handbuch, auf Deutsch oder Englisch und mit Suche.",
+        "by": "Mit da Tastn F oans machst as Handbuch auf, auf Deitsch oda Englisch und mit Suach."
+      }
+    },
+    {
+      "title": "Deine Daten",
+      "card": true,
+      "text": {
+        "de": "Das Programm läuft auf deinem Computer. Deine Schlüssel liegen dort unverschlüsselt, schütze also den Ordner. Ins Internet geht es nur auf deinen Klick, zum Beispiel für die Bibliothek der Gerätetypen.",
+        "by": "As Programm lafft auf deim Computer. Deine Schlüssel liegn do unverschlüsselt, oiso schütz den Ordner. Ins Internet geht's grod auf dein Klick, zum Beispui für de Bibliothek vo de Gerätetypn."
+      }
+    },
+    {
+      "title": "Du entscheidest",
+      "card": true,
+      "text": {
+        "de": "In UniFi ändert das Programm nichts, und der Abgleich löscht nichts in NetBox. Du brauchst NetBox vier Punkt sieben. Für alle Funktionen brauchst du außerdem UniFi Network elf.",
+        "by": "In UniFi ändert as Programm nix, und da Abgleich löscht nix in NetBox. Du brauchst NetBox vier Punkt siebn. Für olle Funktionen brauchst außerdem UniFi Network elf. Pfiat di!"
+      }
+    }
+  ]
+}
