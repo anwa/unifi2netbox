@@ -90,5 +90,22 @@
         "de"
       ]
     }
+  },
+  "videos": {
+    "de": {
+      "file": "dist/videos/unifi2netbox-Vorstellung.mp4",
+      "poster": "screenshots/video.png",
+      "note": {
+        "de": "3:12 Minuten, auf Deutsch oder Bairisch, mit deutschen Untertiteln. Das Video zeigt Version 1.5.2 mit erfundenen Daten. Die Stimmen sind künstlich erzeugt.",
+        "en": "3:12 minutes, in German or Bavarian, with German subtitles. The video shows version 1.5.2 with invented data. The voices are computer-generated."
+      }
+    },
+    "en": {
+      "file": "dist/videos/unifi2netbox-Introduction.mp4",
+      "poster": "screenshots/video.en.png",
+      "note": {
+        "en": "2:59 minutes, with English subtitles. The video shows version 1.5.2 with invented data. The voice is computer-generated."
+      }
+    }
   }
 }
