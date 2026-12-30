@@ -1,6 +1,6 @@
 # Einstellungen
 
-Öffnen Sie **Settings** mit dem Einstellungsknopf in der Kopfzeile, rechts von **Manual**. Der Dialog hat eine Seite je Dienst und dazu die Vorgaben für den Abgleich:
+Öffne **Settings** mit dem Einstellungsknopf in der Kopfzeile, rechts von **Manual**. Der Dialog hat eine Seite je Dienst und dazu die Vorgaben für den Abgleich:
 
 - [NetBox](01-netbox.md): erforderlich.
 - [UniFi Network](02-unifi-network.md): erforderlich.
@@ -26,11 +26,11 @@ Jede Verbindungsseite hat dieselben Grundfelder:
 | CA bundle | eine eigene CA-Datei, um einem selbst signierten Zertifikat zu vertrauen, statt die Prüfung auszuschalten |
 | Request timeout | 1 bis 60 Sekunden je Anfrage |
 
-Verwenden Sie nach Möglichkeit `https://`: Mit `http://` werden Tokens unverschlüsselt übertragen.
+Verwende nach Möglichkeit `https://`: Mit `http://` werden Tokens unverschlüsselt übertragen.
 
 ## Wo die Einstellungen liegen
 
 - Windows: `%LOCALAPPDATA%\unifi2netbox\config.toml`
 - Linux: `~/.config/unifi2netbox/config.toml`
 
-Tokens stehen dort im Klartext. Schützen Sie die Datei und geben Sie sie nie weiter. Siehe [Dateien und Daten](../06-reference/03-files-and-data.md).
+Tokens stehen dort im Klartext. Schütze die Datei und gib sie nie weiter. Siehe [Dateien und Daten](../06-reference/03-files-and-data.md).

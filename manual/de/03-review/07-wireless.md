@@ -16,7 +16,7 @@ Der Filter **Wireless** listet die UniFi-WLANs als Wireless LANs in NetBox für 
 Die Passphrase wird nie gelesen und nie geschrieben.
 
 - Deaktivierte WLANs werden angezeigt, sind aber nicht vorausgewählt.
-- Fehlt das VLAN noch in NetBox, wird das WLAN ohne VLAN geplant, und ein Hinweis nennt das; schreiben Sie die [Netzwerke](03-networks.md) und aktualisieren Sie.
+- Fehlt das VLAN noch in NetBox, wird das WLAN ohne VLAN geplant, und ein Hinweis nennt das; schreibe die [Netzwerke](03-networks.md) und aktualisiere.
 - Ein vorhandenes Wireless LAN in NetBox mit derselben SSID übernimmt Status und Authentifizierung aus UniFi, und ein leeres VLAN oder ein leerer Standort wird gefüllt. Ein anderes VLAN oder ein anderer Standort ist ein Konflikt. Zwei NetBox-WLANs mit derselben SSID sind ebenfalls ein Konflikt.
 
 WLANs werden nur mit der gesamten Auswahl geschrieben.

@@ -6,6 +6,11 @@ only on explicit user instruction. Documentation-only changes have no release ta
 
 ## v1.5.3
 
+### Changed
+
+- German manual: addresses the reader with "du" instead of "Sie", like the
+	website and the introduction films.
+
 ### Fixed
 
 - Manual (English and German): separates what **Apply** writes from the

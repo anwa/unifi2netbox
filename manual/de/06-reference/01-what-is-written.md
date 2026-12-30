@@ -1,6 +1,6 @@
 # Was geschrieben wird
 
-Diese Seite beschreibt, was **Apply** aus dem Prüffenster schreibt. Jedes Schreiben braucht Ihre Auswahl und Bestätigung. „Anlegen“ heißt, dass das Objekt angelegt wird, wenn es fehlt; „Ändern“ heißt, dass vorhandene Objekte wie beschrieben ergänzt oder angeglichen werden.
+Diese Seite beschreibt, was **Apply** aus dem Prüffenster schreibt. Jedes Schreiben braucht deine Auswahl und Bestätigung. „Anlegen“ heißt, dass das Objekt angelegt wird, wenn es fehlt; „Ändern“ heißt, dass vorhandene Objekte wie beschrieben ergänzt oder angeglichen werden.
 
 | NetBox-Objekt | Anlegen | Ändern | Felder |
 | --- | --- | --- | --- |
@@ -20,14 +20,14 @@ Diese Seite beschreibt, was **Apply** aus dem Prüffenster schreibt. Jedes Schre
 | Inventory Item (Laufwerk) | ja | ja | `Disk <slot>`: Teile-ID, Seriennummer, Beschreibung |
 | Inventory Item (SFP) | ja | ja | `Transceiver <interface>`: Teile-ID, Seriennummer, Beschreibung, Hersteller, Interface |
 
-Nie von Apply geschrieben werden: Löschungen jeder Art; Standorte, Rollen, Hersteller, Tags; Device Types, die Sie nicht gewählt haben; der aktuelle Link-Zustand und die aktuelle Geschwindigkeit von Ports; LAGs; WLAN-Passphrasen. In UniFi schreibt keine Aktion etwas.
+Nie von Apply geschrieben werden: Löschungen jeder Art; Standorte, Rollen, Hersteller, Tags; Device Types, die du nicht gewählt hast; der aktuelle Link-Zustand und die aktuelle Geschwindigkeit von Ports; LAGs; WLAN-Passphrasen. In UniFi schreibt keine Aktion etwas.
 
 ## Was andere Aktionen schreiben
 
-Diese Aktionen sind von Apply getrennt, und Sie bestätigen jede einzeln:
+Diese Aktionen sind von Apply getrennt, und du bestätigst jede einzeln:
 
 | Aktion | Was sie in NetBox schreibt |
 | --- | --- |
 | **New...** im [Editor für Device Types](../04-device-types/05-netbox-fields.md) | legt einen Hersteller, einen Owner, eine Owner-Gruppe, ein Tag, eine Plattform oder eine Rolle für Inventory Items an |
-| [Abgleich eines Device Type](../04-device-types/06-netbox-sync.md) | legt einen Device Type und seine Komponentenvorlagen an oder ändert sie; löscht eine Vorlage nur, wenn Sie dafür **Delete in NetBox** wählen |
+| [Abgleich eines Device Type](../04-device-types/06-netbox-sync.md) | legt einen Device Type und seine Komponentenvorlagen an oder ändert sie; löscht eine Vorlage nur, wenn du dafür **Delete in NetBox** wählst |
 | [Wiederherstellung](../07-backup-restore/02-restore.md) | legt die Objekte einer Sicherung an, auch Standorte und Rollen, und ändert oder löscht Objekte je nach Modus |

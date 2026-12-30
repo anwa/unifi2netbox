@@ -9,7 +9,7 @@ Beides erscheint im Detailbereich eines zugeordneten Geräts.
 Die von UniFi gemeldete Firmware-Version wird in das NetBox-Custom-Field `firmware` des Geräts geschrieben.
 
 - Hat NetBox kein solches Feld, zeigt der Bereich **Create the NetBox Custom Field 'firmware' (text, devices)**. Der Haken ist standardmäßig gesetzt, und das Feld wird einmal angelegt, vor allen anderen Schreibvorgängen.
-- Entfernen Sie den Haken, entfallen auch alle Firmware-Werte, weil sie ohne das Feld nicht geschrieben werden können. Haken Sie einen Firmware-Wert an, wird auch das Feld wieder angehakt.
+- Entfernst du den Haken, entfallen auch alle Firmware-Werte, weil sie ohne das Feld nicht geschrieben werden können. Hakst du einen Firmware-Wert an, wird auch das Feld wieder angehakt.
 - Gibt es bereits ein Feld namens `firmware` mit anderem Typ oder für andere Objekte, ändert die Anwendung es nie, und die Firmware wird nicht geschrieben.
 
 Das ist das einzige Custom Field, das die Anwendung je anlegt. Für diesen einen Schritt braucht das NetBox-Token das Recht, Custom Fields anzulegen.

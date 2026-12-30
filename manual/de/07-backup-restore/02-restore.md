@@ -6,18 +6,18 @@
 
 ## Schritte
 
-1. Wählen Sie die Sicherungsdatei mit **Choose...** oder tippen Sie den Pfad ein und klicken Sie auf **Load**. Die Zeile darunter zeigt, woher die Sicherung stammt, ihre NetBox-Version, das Datum und die Zahl der Objekte.
-2. **Target NetBox URL**, **API token**, **Verify TLS certificate**: das NetBox, in das geschrieben wird. Vorbelegt sind die Werte aus Settings; sie gelten nur für diese Wiederherstellung und werden nie gespeichert. Tragen Sie hier eine Testinstanz ein, um dorthin wiederherzustellen, ohne Ihre Einstellungen zu ändern. Das Token braucht Schreibrechte für die wiederhergestellten Objektarten.
-3. Wählen Sie den **Modus** (siehe unten).
-4. Entfernen Sie den Haken bei Bereichen oder Endpunkten, die Sie nicht wiederherstellen möchten.
+1. Wähle die Sicherungsdatei mit **Choose...** oder tippe den Pfad ein und klicke auf **Load**. Die Zeile darunter zeigt, woher die Sicherung stammt, ihre NetBox-Version, das Datum und die Zahl der Objekte.
+2. **Target NetBox URL**, **API token**, **Verify TLS certificate**: das NetBox, in das geschrieben wird. Vorbelegt sind die Werte aus Settings; sie gelten nur für diese Wiederherstellung und werden nie gespeichert. Trage hier eine Testinstanz ein, um dorthin wiederherzustellen, ohne deine Einstellungen zu ändern. Das Token braucht Schreibrechte für die wiederhergestellten Objektarten.
+3. Wähle den **Modus** (siehe unten).
+4. Entferne den Haken bei Bereichen oder Endpunkten, die du nicht wiederherstellen möchtest.
 5. **Check (dry run)** liest das Ziel und zeigt je Endpunkt, was gelöscht, angelegt oder geändert würde, was schon gleich ist und was sich nicht zuordnen lässt. Geschrieben wird nichts.
-6. **Restore** fragt nach und startet. Ändern Sie nach der Prüfung Ziel, Modus oder Auswahl, ist eine neue Prüfung nötig.
+6. **Restore** fragt nach und startet. Änderst du nach der Prüfung Ziel, Modus oder Auswahl, ist eine neue Prüfung nötig.
 
 ## Modi
 
 - **Create missing objects**: Objekte, die das Ziel nicht hat, werden angelegt; vorhandene bleiben, wie sie sind.
-- **Create missing and update differing objects**: Ändert zusätzlich vorhandene Objekte auf die Werte der Sicherung, auch auf leere Werte (eine Wiederherstellung stellt den alten Stand her). Die Prüfung listet jedes Objekt, das sich ändern würde, mit seinen Feldern; entfernen Sie den Haken bei denen, die ihre aktuellen Werte behalten sollen.
-- **Empty NetBox first, then restore**: Löscht die Objekte der gewählten Endpunkte im Ziel und stellt dann wieder her. Vor dem Löschen speichert die Anwendung eine Sicherung des Ziels neben Ihrer Sicherungsdatei (`netbox-backup-<host>-before-restore-<time>.json`), und Sie müssen zur Bestätigung den Hostnamen des Ziels eintippen. Benutzer, Tokens und Berechtigungen werden nie gelöscht.
+- **Create missing and update differing objects**: Ändert zusätzlich vorhandene Objekte auf die Werte der Sicherung, auch auf leere Werte (eine Wiederherstellung stellt den alten Stand her). Die Prüfung listet jedes Objekt, das sich ändern würde, mit seinen Feldern; entferne den Haken bei denen, die ihre aktuellen Werte behalten sollen.
+- **Empty NetBox first, then restore**: Löscht die Objekte der gewählten Endpunkte im Ziel und stellt dann wieder her. Vor dem Löschen speichert die Anwendung eine Sicherung des Ziels neben deiner Sicherungsdatei (`netbox-backup-<host>-before-restore-<time>.json`), und du musst zur Bestätigung den Hostnamen des Ziels eintippen. Benutzer, Tokens und Berechtigungen werden nie gelöscht.
 
 ## Wie Objekte zugeordnet werden
 

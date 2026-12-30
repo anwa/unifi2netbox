@@ -16,7 +16,7 @@
 
 - **UniFi wird einmal neu gelesen.** Eine Änderung wird übersprungen, wenn ihre UniFi-Werte von der Vorschau abweichen oder UniFi das Gerät nicht mehr meldet. Lässt sich UniFi nicht lesen, wird nichts geschrieben, was davon abhängt.
 - **NetBox wird für jede Änderung neu gelesen.** Eine Änderung wird übersprungen, wenn das Objekt gelöscht wurde oder sich ein geplantes Feld seit der Vorschau geändert hat; ein Anlegen wird übersprungen, wenn inzwischen ein Objekt mit demselben Namen, derselben Adresse oder derselben SSID vorhanden ist.
-- Übersprungene Änderungen nennen den Grund. Aktualisieren Sie, prüfen Sie die Zeile und schreiben Sie erneut.
+- Übersprungene Änderungen nennen den Grund. Aktualisiere, prüfe die Zeile und schreibe erneut.
 
 ## Unterbrochenes Anlegen
 
@@ -27,7 +27,7 @@ Wird ein Anlegen unterbrochen (Zeitüberschreitung, Verbindungsabbruch, HTTP 502
 Jedes geschriebene Objekt wird aus NetBox zurückgelesen:
 
 - **Verified**: NetBox enthält die geschriebenen Werte.
-- **Mismatch**: NetBox enthält andere Werte (zum Beispiel durch ein NetBox-Skript geändert); prüfen Sie das Objekt.
+- **Mismatch**: NetBox enthält andere Werte (zum Beispiel durch ein NetBox-Skript geändert); prüfe das Objekt.
 - **Not verified**: Das Zurücklesen ist fehlgeschlagen.
 
 Die Anwendung schreibt nie von sich aus ein zweites Mal.
@@ -37,7 +37,7 @@ Die Anwendung schreibt nie von sich aus ein zweites Mal.
 - nach UniFi schreiben,
 - etwas in NetBox löschen,
 - einen NetBox-Wert leeren, weil UniFi keinen hat,
-- Standorte, Rollen, Hersteller oder andere Custom Fields als `firmware` anlegen, oder einen Device Type, den Sie nicht gewählt haben,
+- Standorte, Rollen, Hersteller oder andere Custom Fields als `firmware` anlegen, oder einen Device Type, den du nicht gewählt hast,
 - eine andere primäre IPv4-Adresse, das VLAN eines Präfixes oder WLANs oder ein Kabel überschreiben.
 
-Andere Aktionen, die Sie jeweils eigens bestätigen, können einiges davon: Die Dialoge **New...** im Editor für Device Types legen Hersteller und Tags an, der [Abgleich eines Device Type](../04-device-types/06-netbox-sync.md) kann eine Komponentenvorlage löschen, und eine [Wiederherstellung](../07-backup-restore/02-restore.md) kann Objekte anlegen, ändern und löschen.
+Andere Aktionen, die du jeweils eigens bestätigst, können einiges davon: Die Dialoge **New...** im Editor für Device Types legen Hersteller und Tags an, der [Abgleich eines Device Type](../04-device-types/06-netbox-sync.md) kann eine Komponentenvorlage löschen, und eine [Wiederherstellung](../07-backup-restore/02-restore.md) kann Objekte anlegen, ändern und löschen.

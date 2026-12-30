@@ -2,9 +2,9 @@
 
 ![Die Einstellungsseite UniFi Network](../../images/settings-unifi-network.png)
 
-- **Base URL**: die lokale Adresse der Konsole, auf der UniFi Network läuft (zum Beispiel Ihr Gateway oder Cloud Key), etwa `https://192.168.1.1` oder `https://unifi.example.com`.
-- **Local API key**: Legen Sie ihn auf dieser Konsole in den UniFi-Einstellungen unter **Integrations** an (lokaler API-Schlüssel). Cloud-Schlüssel (Site Manager) funktionieren nicht.
-- **Site**: **Automatic** verwendet den einzigen Standort, den der Schlüssel sieht. Sieht er mehrere, wählen Sie einen aus der Liste (gefüllt nach **Check connections**) oder geben Sie Name oder ID ein.
+- **Base URL**: die lokale Adresse der Konsole, auf der UniFi Network läuft (zum Beispiel dein Gateway oder Cloud Key), etwa `https://192.168.1.1` oder `https://unifi.example.com`.
+- **Local API key**: Lege ihn auf dieser Konsole in den UniFi-Einstellungen unter **Integrations** an (lokaler API-Schlüssel). Cloud-Schlüssel (Site Manager) funktionieren nicht.
+- **Site**: **Automatic** verwendet den einzigen Standort, den der Schlüssel sieht. Sieht er mehrere, wähle einen aus der Liste (gefüllt nach **Check connections**) oder gib Name oder ID ein.
 
 ## Was gelesen wird
 

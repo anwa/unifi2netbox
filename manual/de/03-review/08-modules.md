@@ -14,7 +14,7 @@ Jedes Modul wird zu einem Inventory Item des Geräts in NetBox:
 | Description | Standard und Revision des Moduls, zum Beispiel `10G BASE-SR, rev A` |
 | Manufacturer | der NetBox-Hersteller, der zum Lieferanten passt (`UBNT` und `Ubiquiti Inc.` passen zu `Ubiquiti`) |
 
-Passt nicht genau ein NetBox-Hersteller, bleibt das Item ohne Hersteller, und ein Hinweis nennt das; die Anwendung legt nicht von sich aus Hersteller an. Legen Sie den Hersteller in NetBox an (oder mit **New...** im Editor für Device Types) und aktualisieren Sie, damit er eingetragen wird.
+Passt nicht genau ein NetBox-Hersteller, bleibt das Item ohne Hersteller, und ein Hinweis nennt das; die Anwendung legt nicht von sich aus Hersteller an. Lege den Hersteller in NetBox an (oder mit **New...** im Editor für Device Types) und aktualisiere, damit er eingetragen wird.
 
 Items werden angelegt und geändert, nie gelöscht. Wird ein Modul entfernt, bleibt sein Item bestehen; wird ein anderes Modul gesteckt, wird das Item geändert, und ein Hinweis zeigt den Wechsel. Ein Port ohne zugehöriges NetBox-Interface wird vermerkt.
 

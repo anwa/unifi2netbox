@@ -6,12 +6,12 @@ Die Gerätefilter (**All**, **New**, **Changed**, **In sync**, **Needs attention
 
 Für jedes UniFi-Gerät sucht die Anwendung ein NetBox-Gerät in dieser Reihenfolge:
 
-1. eine Zuordnung, die Sie früher bestätigt haben,
+1. eine Zuordnung, die du früher bestätigt hast,
 2. derselbe Name (ohne Beachtung von Groß- und Kleinschreibung und Leerzeichen),
 3. dieselbe Seriennummer,
 4. dieselbe MAC-Adresse.
 
-Findet ein Schritt mehr als ein NetBox-Gerät, ist die Zeile ein Konflikt wegen Mehrdeutigkeit und wird nie automatisch zugeordnet. Benennen Sie das doppelte Gerät in NetBox um oder berichtigen Sie es, und aktualisieren Sie dann.
+Findet ein Schritt mehr als ein NetBox-Gerät, ist die Zeile ein Konflikt wegen Mehrdeutigkeit und wird nie automatisch zugeordnet. Benenne das doppelte Gerät in NetBox um oder berichtige es, und aktualisiere dann.
 
 ## Geänderte Geräte
 
@@ -25,13 +25,13 @@ Unter den Feldern zeigt der Bereich die Management-IP und bei Switches die Portl
 
 ![Ein neues Gerät mit Device Type, Rolle, Standort und Status](../../images/review-new-device.png)
 
-Ein UniFi-Gerät ohne Gegenstück in NetBox lässt sich anlegen. Wählen Sie:
+Ein UniFi-Gerät ohne Gegenstück in NetBox lässt sich anlegen. Wähle:
 
-- **Device type**: Ein passender Device Type aus NetBox ist vorausgewählt, wenn er eindeutig ist. **Choose...** öffnet die [Auswahl der Device Types](../04-device-types/01-choosing.md), die auch Definitionen in Ihrem lokalen Typordner und in der devicetype-library findet oder eine neue entwirft; diese werden [beim Schreiben importiert](../04-device-types/04-import.md).
+- **Device type**: Ein passender Device Type aus NetBox ist vorausgewählt, wenn er eindeutig ist. **Choose...** öffnet die [Auswahl der Device Types](../04-device-types/01-choosing.md), die auch Definitionen in deinem lokalen Typordner und in der devicetype-library findet oder eine neue entwirft; diese werden [beim Schreiben importiert](../04-device-types/04-import.md).
 - **Role**: die Standardrolle aus den [Vorgaben für den Abgleich](../02-settings/06-sync-defaults.md) oder eine beliebige NetBox-Rolle.
 - **Site** und **Status**.
 
-Zeilen ohne Device Type oder Rolle zeigen **Needs attention** und blockieren das Schreiben der gesamten Auswahl, bis Sie sich entscheiden oder den Haken entfernen.
+Zeilen ohne Device Type oder Rolle zeigen **Needs attention** und blockieren das Schreiben der gesamten Auswahl, bis du dich entscheidest oder den Haken entfernst.
 
 ## Übereinstimmende Geräte
 
@@ -41,7 +41,7 @@ Zugeordnete Geräte ohne Unterschiede. Hier ist nichts zu tun.
 
 ![Geräte, die nur NetBox kennt](../../images/review-netbox-only.png)
 
-NetBox-Geräte, die UniFi nicht meldet, standardmäßig nur vom NetBox-Standort aus Sync defaults. Sie werden nur zur Prüfung aufgelistet: Die Anwendung löscht sie nicht. Entscheiden Sie in NetBox, ob das Gerät nicht mehr da, ausgeschaltet oder an anderer Stelle dokumentiert ist.
+NetBox-Geräte, die UniFi nicht meldet, standardmäßig nur vom NetBox-Standort aus Sync defaults. Sie werden nur zur Prüfung aufgelistet: Die Anwendung löscht sie nicht. Entscheide in NetBox, ob das Gerät nicht mehr da, ausgeschaltet oder an anderer Stelle dokumentiert ist.
 
 ## Ein einzelnes Gerät schreiben
 
