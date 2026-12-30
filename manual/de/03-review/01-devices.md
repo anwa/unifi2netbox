@@ -41,7 +41,7 @@ Zugeordnete Geräte ohne Unterschiede. Hier ist nichts zu tun.
 
 ![Geräte, die nur NetBox kennt](../../images/review-netbox-only.png)
 
-NetBox-Geräte, die UniFi nicht meldet, standardmäßig nur vom NetBox-Standort aus Sync defaults. Sie werden nur zur Prüfung aufgelistet: Die Anwendung löscht nie etwas. Entscheiden Sie in NetBox, ob das Gerät nicht mehr da, ausgeschaltet oder an anderer Stelle dokumentiert ist.
+NetBox-Geräte, die UniFi nicht meldet, standardmäßig nur vom NetBox-Standort aus Sync defaults. Sie werden nur zur Prüfung aufgelistet: Die Anwendung löscht sie nicht. Entscheiden Sie in NetBox, ob das Gerät nicht mehr da, ausgeschaltet oder an anderer Stelle dokumentiert ist.
 
 ## Ein einzelnes Gerät schreiben
 

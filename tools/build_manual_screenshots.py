@@ -26,11 +26,12 @@ if sys.platform == "win32":
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
 from PySide6.QtCore import QEvent, QThreadPool  # noqa: E402
-from PySide6.QtGui import QColor, QImage  # noqa: E402
+from PySide6.QtGui import QColor, QFont, QFontDatabase, QImage  # noqa: E402
 from PySide6.QtWidgets import (  # noqa: E402
     QApplication,
     QLabel,
     QLineEdit,
+    QSplitter,
     QStatusBar,
 )
 
@@ -106,6 +107,7 @@ from unifi2netbox.typedraft import draft_from_unifi  # noqa: E402
 SITE = "Example Lab"
 WHEN = "2026-11-15T09:30:00+00:00"
 WIDTH, HEIGHT = 1480, 860
+FONT = "Segoe UI"
 # Shown instead of the temporary folder, whose path contains the user name.
 DEMO_FOLDER = r"C:\Users\demo\AppData\Local\unifi2netbox"
 
@@ -634,6 +636,8 @@ class Shooter:
         )
         window.resize(WIDTH, HEIGHT)
         window.show()
+        # Wide enough for both value columns of the detail panel.
+        window.findChild(QSplitter).setSizes([800, 640])
         self.settle(window)
         return window
 
@@ -712,6 +716,9 @@ class Shooter:
         editor.set_catalog(DEMO_CATALOG)
         editor.run_validation()
         editor.table_view.folds["netbox"].set_collapsed(True)
+        # Less room for the empty validation, so that the component rows show.
+        editor.right_splitter.setSizes([690, 60])
+        editor.table_view.splitter.setSizes([200, 60, 30, 330])
         self.save(editor, "type-editor-table")
         editor.table_view.folds["netbox"].set_collapsed(False)
         sizes = editor.table_view.splitter.sizes()
@@ -890,11 +897,25 @@ class Shooter:
         self.settle(window)
 
 
+def use_system_font(app: QApplication) -> None:
+    """Use the Windows interface font of the real application.
+
+    The offscreen platform does not know the system font and would take any
+    font of the folder, so the family is checked instead of assumed.
+    """
+    if sys.platform != "win32":
+        return
+    if FONT not in QFontDatabase.families():
+        raise SystemExit(f"{FONT} is not available; the pictures would be wrong.")
+    app.setFont(QFont(FONT, 9))
+
+
 def main() -> None:
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("manual/images")
     out.mkdir(parents=True, exist_ok=True)
     pipeline.refresh_snapshots = fake_refresh
     app = QApplication.instance() or QApplication([])
+    use_system_font(app)
     theme.apply_theme(app, False)
     with tempfile.TemporaryDirectory() as folder:
         Shooter(app, out, Path(folder)).run()

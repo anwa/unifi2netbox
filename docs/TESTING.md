@@ -1067,6 +1067,12 @@ screenshots were rendered offscreen with `tools/build_manual_screenshots.py`
 from fictional demo data and reviewed visually; no real system data or local
 path appears in them. Not verified: the manual window in a packaged build.
 
+On 2026-12-30 the assistant corrected the manual (application 1.5.3 working
+tree on top of commit 5ed6a44): all 34 pictures were rendered again offscreen
+with Segoe UI from the fictional demo data and reviewed visually. The
+statements about creating and deleting were compared with the source code. No
+NetBox or UniFi system was contacted. Not verified: a packaged build.
+
 On 2026-11-15 the assistant checked M11 slice 7 (application 1.0.7 working
 tree on top of commit d2f40ad) with live read data and nothing written. The
 review window rendered offscreen (`QT_QPA_FONTDIR=C:/Windows/Fonts`) with the

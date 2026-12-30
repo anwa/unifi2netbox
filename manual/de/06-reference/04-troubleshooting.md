@@ -25,7 +25,7 @@
 
 **Ein neues Gerät zeigt „Needs attention“.** Wählen Sie Device Type und Rolle. Passt kein Device Type, entwerfen Sie mit **Choose...** > **New...** einen; siehe [Device Types](../04-device-types/index.md).
 
-**„Manufacturer ... is not in NetBox“.** Die gewählte Definition lässt sich erst importieren, wenn der Hersteller in NetBox vorhanden ist; legen Sie ihn dort an und aktualisieren Sie.
+**„Manufacturer ... is not in NetBox“.** Die gewählte Definition lässt sich erst importieren, wenn der Hersteller in NetBox vorhanden ist; legen Sie ihn mit **New...** im Editor für Device Types (oder in NetBox) an und aktualisieren Sie.
 
 **Die Auswahl meldet, dass der Index der Bibliothek nicht geladen ist.** Klicken Sie auf **Refresh library** (oder Settings > Device types > **Refresh index**). „GitHub rate limit reached“ bedeutet zu viele Anfragen von Ihrer Adresse in der letzten Stunde; versuchen Sie es später erneut.
 
