@@ -195,6 +195,21 @@ Packages workflow built `unifi2netbox_1.5.2_amd64.deb` and the Linux tarball
 attached to the public GitHub release v1.5.2 (approved by the user on
 2026-12-29).
 
+Release v1.5.3 (tag v1.5.3 on commit 6b3afbd, manual corrections) was built
+on 2027-01-01 the same way from a clean detached worktree at the tagged
+commit: bundle check and native smoke test passed (1 passed, 1 skipped), the
+exe reports `1.5.3`, the bundled manual is identical to the repository, the
+directory is about 131 MB and the installer `unifi2netbox-1.5.3-setup.exe` is
+45.9 MB (SHA-256
+`AB006B2189CCBBC84354320F8374210D3FF250D854654D4A89D617A454E8BFC8`), also
+copied to the local `dist\installer\`. Not verified: installer
+upgrade/uninstall, and the manual window inside the packaged app. The Windows
+build is not code-signed.
+The Offline Tests and Packages workflows passed for main and the tag; the
+Packages workflow built `unifi2netbox_1.5.3_amd64.deb` and the Linux tarball.
+All three files and `SHA256SUMS.txt` are attached to the public GitHub release
+v1.5.3 (approved by the user on 2027-01-01).
+
 ```powershell
 python -m pip install -r requirements-build.txt
 python -m PyInstaller --noconfirm --clean --windowed --onedir --name unifi2netbox --icon src/unifi2netbox/resources/unifi2netbox.ico --paths src --recursive-copy-metadata unifi2netbox --add-data "LICENSE:." --add-data "docs/THIRD_PARTY_NOTICES.md:." --add-data "manual:manual" --add-data "src/unifi2netbox/resources:unifi2netbox/resources" src/unifi2netbox/__main__.py
