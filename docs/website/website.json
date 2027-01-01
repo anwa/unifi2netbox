@@ -1,6 +1,6 @@
 {
   "slug": "unifi2netbox",
-  "reviewed": "1.5.2",
+  "reviewed": "1.5.3",
   "name": "unifi2netbox",
   "order": 60,
   "license": "MIT",
