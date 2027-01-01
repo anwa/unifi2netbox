@@ -8,8 +8,8 @@ only on explicit user instruction. Documentation-only changes have no release ta
 
 ### Changed
 
-- German manual: addresses the reader with "du" instead of "Sie", like the
-	website and the introduction films.
+- German manual and `README.de.md`: address the reader with "du" instead of
+	"Sie", like the website and the introduction films.
 
 ### Fixed
 
