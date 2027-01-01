@@ -20,14 +20,14 @@ Die Leiste zum Schreiben und die Bestätigung zählen die Device Types mit. Ein 
 
 ## Wann die Anwendung nicht importiert
 
-| Situation | Was Sie sehen |
+| Situation | Was du siehst |
 | --- | --- |
 | NetBox hat denselben Hersteller mit demselben Modell oder derselben Teilenummer schon | Der vorhandene Typ wird verwendet; importiert wird nichts. |
-| Der Hersteller fehlt in NetBox | Blockiert: Legen Sie ihn mit **New...** im Editor (oder in NetBox) an und aktualisieren Sie. |
-| Owner, Plattform, Tag, Rolle für Inventory Items oder Hersteller eines Items fehlt | Der Import wird übersprungen, bevor etwas geschrieben wird (auch im Probelauf); wählen oder legen Sie das Fehlende im Editor an. |
+| Der Hersteller fehlt in NetBox | Blockiert: Lege ihn mit **New...** im Editor (oder in NetBox) an und aktualisiere. |
+| Owner, Plattform, Tag, Rolle für Inventory Items oder Hersteller eines Items fehlt | Der Import wird übersprungen, bevor etwas geschrieben wird (auch im Probelauf); wähle das Fehlende oder lege es im Editor an. |
 | Die Definition hat `front_image` oder `rear_image`, aber keine lokale Datei | Import ohne dieses Bild; ein Hinweis nennt das. |
-| Die Definition hat Typen von Modulschächten | Import ohne diese; tragen Sie sie in NetBox ein. |
-| Die Definition ist ungültig | Blockiert: Berichtigen Sie sie im Editor. |
+| Die Definition hat Typen von Modulschächten | Import ohne diese; trage sie in NetBox ein. |
+| Die Definition ist ungültig | Blockiert: Berichtige sie im Editor. |
 | Der Import ist nicht angehakt | Die Geräte, die den Typ brauchen, werden nicht geschrieben. |
 
 Schlägt das Hochladen eines Bildes fehl, wird das gemeldet, der Typ bleibt aber bestehen. Schlägt der Import fehl, werden die davon abhängigen Geräte mit Angabe des Grundes übersprungen; so entsteht kein Gerät mit falschem Typ. Nach einem unterbrochenen Anlegen wird in NetBox nachgesehen, nie blind wiederholt.

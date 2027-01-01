@@ -6,9 +6,9 @@ Der Editor liest beim Öffnen (und mit **Reload from NetBox**) alle Device Types
 
 ## Unterschiede sehen
 
-- Der Baum färbt jede Datei: **grün** gleich wie in NetBox, **gelb** abweichend, **rot** nicht in NetBox. NetBox-Typen ohne lokale Datei werden nicht aufgelistet; mit **New > From NetBox...** holen Sie sich einen.
+- Der Baum färbt jede Datei: **grün** gleich wie in NetBox, **gelb** abweichend, **rot** nicht in NetBox. NetBox-Typen ohne lokale Datei werden nicht aufgelistet; mit **New > From NetBox...** holst du dir einen.
 - Über den Attributen fasst eine Zeile die Unterschiede zusammen.
-- Ein abweichendes Feld oder eine abweichende Zelle einer Vorlage ist **gelb**; der Tooltip zeigt den NetBox-Wert. Wählen Sie nach einem Rechtsklick **Use NetBox value**, um ihn zu übernehmen (bei einer Vorlagenzeile auch **Use NetBox values for this row**). Bei Tags, Custom Fields und Bildern geht das genauso.
+- Ein abweichendes Feld oder eine abweichende Zelle einer Vorlage ist **gelb**; der Tooltip zeigt den NetBox-Wert. Wähle nach einem Rechtsklick **Use NetBox value**, um ihn zu übernehmen (bei einer Vorlagenzeile auch **Use NetBox values for this row**). Bei Tags, Custom Fields und Bildern geht das genauso.
 - Vorlagenzeilen, die es nur in NetBox gibt, stehen **ausgegraut** unter den Zeilen der Definition (mit *NetBox* gekennzeichnet); ein Rechtsklick und **Add to the definition** übernimmt eine davon. Zeilen, die es nur in der Datei gibt, haben einen **roten** Namen.
 - Register mit Unterschieden tragen einen Punkt.
 
@@ -34,7 +34,7 @@ Die Bestätigung listet jeden Schritt. Ist **Dry run** angehakt, führt die Anwe
 
 ## Alle abgleichen
 
-**Sync all...** listet jede gelbe und rote Definition mit einem Kontrollkästchen: Gelbe überschreiben NetBox mit den lokalen Werten, rote werden importiert. Die Anwendung prüft zuerst alle und fragt dann einmal, mit Schritten und Warnungen je Typ; blockierte Typen werden übersprungen. Um je Wert zu entscheiden, verwenden Sie **Sync with NetBox** beim einzelnen Typ.
+**Sync all...** listet jede gelbe und rote Definition mit einem Kontrollkästchen: Gelbe überschreiben NetBox mit den lokalen Werten, rote werden importiert. Die Anwendung prüft zuerst alle und fragt dann einmal, mit Schritten und Warnungen je Typ; blockierte Typen werden übersprungen. Um je Wert zu entscheiden, verwende **Sync with NetBox** beim einzelnen Typ.
 
 ## Geräte, die den Typ schon verwenden
 

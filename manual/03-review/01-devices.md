@@ -57,8 +57,8 @@ Matched devices without differences. Nothing to do.
 ![Devices that only NetBox knows](../images/review-netbox-only.png)
 
 NetBox devices that UniFi does not report, by default only from the NetBox
-site in Sync defaults. They are listed for your review only: the app never
-deletes anything. Decide in NetBox whether the device is gone, offline or
+site in Sync defaults. They are listed for your review only: the app does
+not delete them. Decide in NetBox whether the device is gone, offline or
 documented elsewhere.
 
 ## Apply this device

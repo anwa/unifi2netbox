@@ -35,6 +35,7 @@ where definitions are kept and how to contribute them to the library.
   existing devices.
 - Manufacturers, owners, owner groups, tags, platforms and inventory item
   roles are created only from a **New...** dialog in the editor, after you
-  click **Create** there. The app never creates sites or device roles.
+  click **Create** there. The editor never creates sites or device
+  roles.
 - techspecs.ui.com and GitHub are only read, on your request; the app sends
   them a model name or file name, nothing about your network.

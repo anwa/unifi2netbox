@@ -49,3 +49,9 @@ The app never writes again on its own.
 - create sites, roles, manufacturers or Custom Fields other than
   `firmware`, or a device type you did not choose,
 - overwrite another primary IPv4, a prefix VLAN, a WLAN VLAN or a cable.
+
+Other actions, each with its own confirmation, can do some of this: the
+**New...** dialogs of the device type editor create manufacturers and tags,
+the [device type sync](../04-device-types/06-netbox-sync.md) can delete a
+component template, and a [restore](../07-backup-restore/02-restore.md) can
+create, change and delete objects.

@@ -4,6 +4,25 @@ All application changes are documented here. Versions use `vx.y.z`: patch for
 ordinary code commits, minor for an approved functional milestone merge, major
 only on explicit user instruction. Documentation-only changes have no release tag.
 
+## v1.5.3
+
+### Changed
+
+- German manual and `README.de.md`: address the reader with "du" instead of
+	"Sie", like the website and the introduction films.
+
+### Fixed
+
+- Manual (English and German): separates what **Apply** writes from the
+	actions with their own confirmation. The pages on requirements, sync
+	defaults, devices, safeguards and "What is written" said that the app
+	never creates manufacturers or tags and never deletes anything, although
+	the **New...** dialogs, the device type sync and a restore can.
+- Manual pictures: rendered with Segoe UI like the real application instead
+	of a random font of the system, with both value columns of the detail
+	panel and the component rows of the editor visible. The script
+	`tools/build_manual_screenshots.py` stops when the font is missing.
+
 ## v1.5.2
 
 ### Added

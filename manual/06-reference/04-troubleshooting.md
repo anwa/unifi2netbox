@@ -40,8 +40,8 @@ If no device type fits, use **Choose...** > **New...** to draft one; see
 [Device types](../04-device-types/index.md).
 
 **"Manufacturer ... is not in NetBox".** The chosen definition cannot be
-imported until the manufacturer exists in NetBox; create it there and
-refresh.
+imported until the manufacturer exists in NetBox; create it with **New...** in
+the device type editor (or in NetBox) and refresh.
 
 **The picker says the library index is not loaded.** Click **Refresh
 library** (or Settings > Device types > **Refresh index**). "GitHub rate limit

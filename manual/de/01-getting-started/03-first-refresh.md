@@ -1,6 +1,6 @@
 # Die erste Aktualisierung
 
-Klicken Sie auf **Refresh** (oder drücken Sie **F5**). Die Anwendung liest NetBox und UniFi (und die optionalen Dienste), ordnet die Geräte einander zu und baut die Prüfung auf. Dabei wird nur gelesen und nichts geschrieben.
+Klicke auf **Refresh** (oder drücke **F5**). Die Anwendung liest NetBox und UniFi (und die optionalen Dienste), ordnet die Geräte einander zu und baut die Prüfung auf. Dabei wird nur gelesen und nichts geschrieben.
 
 ![Nach der ersten Aktualisierung](../../images/review-overview.png)
 

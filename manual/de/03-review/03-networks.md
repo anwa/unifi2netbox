@@ -19,4 +19,4 @@ Jede Netzwerkzeile hat im Detailbereich zwei Kontrollkästchen: das VLAN und das
 - **Konflikte** (angezeigt, nie geschrieben): ein Präfix mit einem anderen VLAN, dasselbe Präfix zweimal, zwei UniFi-Netzwerke mit derselben VLAN-ID.
 - Deaktivierte UniFi-Netzwerke werden nur zur Information angezeigt.
 
-Schreiben Sie zuerst die Netzwerke: Interfaces, WLANs und die VLANs der Ports verwenden die VLAN-Gruppe. In einem Lauf schreibt die Anwendung Netzwerke vor allem, was davon abhängt; VLANs aus demselben Lauf stehen für Interfaces und WLANs nach der nächsten Aktualisierung bereit.
+Schreibe zuerst die Netzwerke: Interfaces, WLANs und die VLANs der Ports verwenden die VLAN-Gruppe. In einem Lauf schreibt die Anwendung Netzwerke vor allem, was davon abhängt; VLANs aus demselben Lauf stehen für Interfaces und WLANs nach der nächsten Aktualisierung bereit.

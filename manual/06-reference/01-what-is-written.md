@@ -1,6 +1,7 @@
 # What is written
 
-Every write needs your selection and confirmation. "Create" means the object
+This page describes what **Apply** writes from the review window. Every write
+needs your selection and confirmation. "Create" means the object
 is created when missing; "update" means existing objects are completed or
 aligned as described.
 
@@ -22,6 +23,16 @@ aligned as described.
 | Inventory item (drive) | yes | yes | `Disk <slot>`: part ID, serial, description |
 | Inventory item (SFP) | yes | yes | `Transceiver <interface>`: part ID, serial, description, manufacturer, interface |
 
-Never written: anything in UniFi; deletions of any kind; sites, roles,
-manufacturers, tags; device types you did not choose; the live link state and
-speed of ports; LAGs; Wi-Fi passphrases.
+Never written by Apply: deletions of any kind; sites, roles, manufacturers,
+tags; device types you did not choose; the live link state and speed of
+ports; LAGs; Wi-Fi passphrases. UniFi is never written by any action.
+
+## Written by other actions
+
+These actions are separate from Apply, and you confirm each of them:
+
+| Action | What it writes in NetBox |
+| --- | --- |
+| **New...** in the [device type editor](../04-device-types/05-netbox-fields.md) | creates a manufacturer, owner, owner group, tag, platform or inventory item role |
+| [Device type sync](../04-device-types/06-netbox-sync.md) | creates or changes a device type and its component templates; deletes a template only when you choose **Delete in NetBox** for it |
+| [Restore](../07-backup-restore/02-restore.md) | creates the objects of a backup, also sites and roles, and changes or deletes objects depending on the mode |

@@ -1,6 +1,6 @@
 # Berechtigungen
 
-Verwenden Sie eigene Tokens und Schlüssel mit den geringsten Rechten, die ausreichen.
+Verwende eigene Tokens und Schlüssel mit den geringsten Rechten, die ausreichen.
 
 ## API-Token für NetBox
 
@@ -13,9 +13,9 @@ Verwenden Sie eigene Tokens und Schlüssel mit den geringsten Rechten, die ausre
 
 Fehlen optionale Leserechte (zum Beispiel für Wireless LANs), entfällt nur dieser Teil der Prüfung; sie zeigt einen Hinweis.
 
-**Zum Schreiben** braucht es zusätzlich, je nachdem, was Sie schreiben:
+**Zum Schreiben** braucht es zusätzlich, je nachdem, was du schreibst:
 
-| Was Sie schreiben | Berechtigungen |
+| Was du schreibst | Berechtigungen |
 | --- | --- |
 | Geräte | DCIM device: add, change |
 | Custom Field für die Firmware (einmalig) | Extras custom field: add |
@@ -37,4 +37,4 @@ Das Recht `delete` braucht die Anwendung nur für **Delete in NetBox** beim [Abg
 - **UniFi Access**: ein Access-API-Token, das nur Geräte lesen darf.
 - **UniFi Drive**: ein lokaler API-Schlüssel des UNAS.
 
-An UniFi sendet die Anwendung nur Leseanfragen. Ist ein Schlüssel einmal nach außen gelangt (zum Beispiel in ein Ticket kopiert), widerrufen Sie ihn in der Konsole und legen Sie einen neuen an.
+An UniFi sendet die Anwendung nur Leseanfragen. Ist ein Schlüssel einmal nach außen gelangt (zum Beispiel in ein Ticket kopiert), widerrufe ihn in der Konsole und lege einen neuen an.

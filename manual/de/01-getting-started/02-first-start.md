@@ -1,16 +1,16 @@
 # Der erste Start
 
-Beim allerersten Start öffnet die Anwendung **Settings**, weil noch keine Verbindung eingerichtet ist. Schließen Sie den Dialog, zeigt das Fenster **Open settings**.
+Beim allerersten Start öffnet die Anwendung **Settings**, weil noch keine Verbindung eingerichtet ist. Schließt du den Dialog, zeigt das Fenster **Open settings**.
 
 ![Das Fenster, bevor etwas eingerichtet ist](../../images/first-start.png)
 
 ## Verbindungen eingeben
 
-1. Geben Sie auf der Seite **NetBox** die Basis-URL (zum Beispiel `https://netbox.example.com`, ohne `/api`) und ein API-Token ein.
-2. Geben Sie auf der Seite **UniFi Network** die URL der Konsole und einen lokalen API-Schlüssel ein. Sieht der Schlüssel mehrere Standorte, wählen Sie den Standort.
-3. Wählen Sie auf **Sync defaults** den Standort unter **NetBox site for UniFi devices** und unter **Default device role** eine Standardrolle für neue Geräte.
-4. Optional: Füllen Sie **UniFi Protect**, **UniFi Access** und **UniFi Drive** aus.
-5. Klicken Sie auf **Check connections**, um die Werte zu prüfen, ohne zu speichern, und dann auf **Save**. Save prüft die Verbindungen noch einmal und schreibt alle Seiten gemeinsam; schlägt etwas fehl, wird nichts gespeichert.
+1. Gib auf der Seite **NetBox** die Basis-URL (zum Beispiel `https://netbox.example.com`, ohne `/api`) und ein API-Token ein.
+2. Gib auf der Seite **UniFi Network** die URL der Konsole und einen lokalen API-Schlüssel ein. Sieht der Schlüssel mehrere Standorte, wähle den Standort.
+3. Wähle auf **Sync defaults** den Standort unter **NetBox site for UniFi devices** und unter **Default device role** eine Standardrolle für neue Geräte.
+4. Optional: Fülle **UniFi Protect**, **UniFi Access** und **UniFi Drive** aus.
+5. Klicke auf **Check connections**, um die Werte zu prüfen, ohne zu speichern, und dann auf **Save**. Save prüft die Verbindungen noch einmal und schreibt alle Seiten gemeinsam; schlägt etwas fehl, wird nichts gespeichert.
 
 Jede Seite ist unter [Einstellungen](../02-settings/index.md) beschrieben.
 

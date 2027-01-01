@@ -9,6 +9,6 @@ Optional. Ergänzt die Prüfung um den NVR und die Kameras.
 
 ## In der Prüfung
 
-Protect-Geräte erscheinen als Geräte mit der Kennzeichnung *from UniFi Protect*. Ein Gerät, das auch UniFi Network meldet (gleiche MAC), kommt aus Network. Kameras und NVRs erhalten nie die Standardrolle für Netzwerkgeräte: Legen Sie passende Rollen in NetBox an (zum Beispiel `Camera` und `NVR`) und wählen Sie sie je Gerät. Kameras anderer Hersteller erhalten nur bei exakt gleichem Modell einen Device Type.
+Protect-Geräte erscheinen als Geräte mit der Kennzeichnung *from UniFi Protect*. Ein Gerät, das auch UniFi Network meldet (gleiche MAC), kommt aus Network. Kameras und NVRs erhalten nie die Standardrolle für Netzwerkgeräte: Lege passende Rollen in NetBox an (zum Beispiel `Camera` und `NVR`) und wähle sie je Gerät. Kameras anderer Hersteller erhalten nur bei exakt gleichem Modell einen Device Type.
 
 Auf Aufzeichnungen und Videostreams wird nie zugegriffen. Lässt sich Protect nicht lesen, arbeiten NetBox und UniFi Network wie gewohnt.

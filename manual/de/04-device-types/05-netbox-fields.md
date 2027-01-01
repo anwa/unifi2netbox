@@ -19,13 +19,13 @@ Hersteller, Owner, Standardplattform sowie Rolle und Hersteller von Inventory It
 
 ![Ein neuer Owner](../../images/type-new-owner.png)
 
-Der Slug folgt dem Namen, bis Sie ihn ändern. Ein Owner braucht eine Owner-Gruppe; die Liste der Gruppen hat ein eigenes **New...**.
+Der Slug folgt dem Namen, bis du ihn änderst. Ein Owner braucht eine Owner-Gruppe; die Liste der Gruppen hat ein eigenes **New...**.
 
 **Create** schreibt das Objekt sofort nach NetBox; der Klick ist die Freigabe. Hat NetBox schon ein Objekt mit diesem Namen oder Slug, wird es ausgewählt, statt ein zweites anzulegen. Nach einem unterbrochenen Anlegen wird nachgesehen, nie wiederholt. Das Objekt wird zurückgelesen, im Schreibverlauf gespeichert und in dem Feld ausgewählt, aus dem der Dialog geöffnet wurde.
 
 ## Tags
 
-Tags werden mit ihrem Slug gespeichert. Wählen Sie einen aus der Liste (oder tippen Sie seinen Slug ein) und klicken Sie auf **Add**; ein Klick auf ein Tag entfernt es. **New tag...** legt ein Tag in NetBox an und fügt es hinzu.
+Tags werden mit ihrem Slug gespeichert. Wähle einen aus der Liste (oder tippe seinen Slug ein) und klicke auf **Add**; ein Klick auf ein Tag entfernt es. **New tag...** legt ein Tag in NetBox an und fügt es hinzu.
 
 ## Bilder
 
